@@ -8,6 +8,22 @@ My work brings together **Python automation, infrastructure and network security
 
 ## Featured Project
 
+### 🔐 [SecureDesk — Auth0 Identity & Access Management Demo](https://github.com/kenjiegitau/securedesk-auth0-iam-demo)
+
+Built a **working IAM proof of concept** using Python, Flask and Auth0, demonstrating how a SaaS organisation can secure customer authentication, enforce role-based permissions and protect backend APIs.
+
+- Integrated **Auth0 Universal Login** using OAuth 2.0 and OpenID Connect.
+- Implemented **Role-Based Access Control (RBAC)** for standard users and administrators.
+- Implemented JWT signature, issuer, audience, expiry and permission validation.
+- Successfully completed **five local test scenarios**, demonstrating HTTP 200, 401 and 403 responses.
+- Documented business requirements, system architecture, security test evidence, customer value and production limitations.
+
+**Business value:** Demonstrates how organisations can centralise identity management, enforce least-privilege access and reduce reliance on custom authentication infrastructure.
+
+**Skills demonstrated:** Python · Flask · Auth0 · IAM · OAuth 2.0 · OpenID Connect · JWT · RBAC · REST API Security · Technical Pre-Sales · Solutions Engineering
+
+## Projects & Research
+
 ### ☁️ [Azure Cloud Automation & Deployment](https://github.com/kenjiegitau/azure-cloud-automation)
 
 Built a **local, Azure-compatible SaaS performance reporting prototype** using Python, Azure Functions, the Azure Blob Storage SDK and Azurite.
@@ -18,16 +34,6 @@ Built a **local, Azure-compatible SaaS performance reporting prototype** using P
 - Documented the workflow, architecture, local setup and limitations.
 
 **Skills demonstrated:** Python · Azure Functions · Azure Blob Storage SDK · Azurite · pytest · Git · GitHub · GitHub Actions · CI/CD · JSON Processing
-
-## Projects & Research
-
-### ☁️ [AWS Solutions Architecture](https://github.com/kenjiegitau/aws-solutions-architecture)
-
-Designed and documented a secure, scalable serverless architecture for a hypothetical e-commerce application using AWS CloudFront, S3, Cognito, API Gateway, Lambda and DynamoDB.
-
-The case study demonstrates cloud solution design, identity and access management (IAM), security, availability, scalability, cost considerations and the technical reasoning behind architectural decisions.
-
-**Technologies:** AWS · CloudFront · S3 · Cognito · API Gateway · Lambda · DynamoDB · IAM · CloudWatch
 
 ### 🤝 [Cross-Border Technology Strategy & Security Architecture](https://github.com/kenjiegitau/cross-border-technology-consulting)
 
@@ -50,21 +56,13 @@ Produced a structured consulting assessment covering business requirements, cybe
 
 **Skills demonstrated:** Technical Consulting · Cloud Solution Architecture · IAM · Requirements Engineering · Cybersecurity Strategy · Risk Assessment · Commercial Evaluation · Stakeholder Communication
 
-### 🔐 [Network Traffic Obfuscation Research](https://github.com/kenjiegitau/defence-network-traffic-research)
+### ☁️ [AWS Solutions Architecture](https://github.com/kenjiegitau/aws-solutions-architecture)
 
-**University of West London | BSc (Hons) Cyber Security**
+Designed and documented a secure, scalable serverless architecture for a hypothetical e-commerce application using AWS CloudFront, S3, Cognito, API Gateway, Lambda and DynamoDB.
 
-**Project Grade: First Class (1st)**
+The case study demonstrates cloud solution design, identity and access management (IAM), security, availability, scalability, cost considerations and the technical reasoning behind architectural decisions.
 
-*Evaluating the Effectiveness of Traffic Obfuscation Techniques Against Traffic Analysis Attacks in Defence-Oriented Network Environments*
-
-Conducted experimental network security research investigating packet padding, timing manipulation and traffic obfuscation techniques within simulated defence-oriented environments.
-
-Used Python and Wireshark to evaluate encrypted network traffic, identify observable metadata patterns and assess the effectiveness and limitations of traffic obfuscation.
-
-**Skills demonstrated:** Linux · Linux CLI · Python · Wireshark · Network Security · DNS · HTTP · TCP/TLS · Packet Analysis · Encrypted Traffic Analysis · Traffic Obfuscation · Experimental Research
-
-📄 [View Full Research, Technical Findings & Wireshark Evidence](https://github.com/kenjiegitau/defence-network-traffic-research)
+**Technologies:** AWS · CloudFront · S3 · Cognito · API Gateway · Lambda · DynamoDB · IAM · CloudWatch
 
 ## Technical Focus
 
